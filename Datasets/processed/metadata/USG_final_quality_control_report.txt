@@ -1,0 +1,15 @@
+FINAL USG DATASET QUALITY CONTROL REPORT
+=======================================================
+Generated: 2026-12-23 21:49:38.777048
+
+Total Original Images: 3200
+Unique Image Contents: 3120
+Duplicate Groups: 80
+Files in Duplicate Groups: 160
+Extra Duplicate Copies: 80
+Consistent Duplicate Groups: 44
+Conflicting Duplicate Groups: 36
+Appearance Label Conflicts: 32
+Visibility Label Conflicts: 4
+Unreadable Images: Not checked
+Unique Manifest Records: 3120
