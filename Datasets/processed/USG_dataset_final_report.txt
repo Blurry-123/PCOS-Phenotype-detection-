@@ -1,0 +1,28 @@
+
+PCOSGen Ultrasound Dataset - Final Report
+==========================================
+
+Total original images: 3200
+Total processed ultrasound images: 3200
+
+Image preprocessing:
+- Image format: Grayscale
+- Target dimensions: 256 x 256
+- Resize method: Aspect-ratio-preserving resize with padding
+
+Image quality check:
+- Valid images: 3200
+- Unreadable images: 0
+- Incorrect dimensions: 0
+
+Label distribution:
+appearance_label
+Appears abnormal    2297
+Appears normal       903
+
+Polycystic ovary visibility:
+ovary_visibility_label
+Not-visible    2838
+Visible         362
+
+All processed images and metadata are stored in the processed dataset folder.
